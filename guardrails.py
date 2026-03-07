@@ -24,64 +24,6 @@ def load_categories():
 CATEGORIES = load_categories()
 
 
-# --------------------------
-# GREETING
-# --------------------------
-
-def is_greeting(text):
-
-    greetings = ["hi", "hello", "hey", "hii", "good morning", "good evening"]
-
-    text = text.lower()
-
-    return any(g in text for g in greetings)
-
-
-# --------------------------
-# SUPPORT DETECTION
-# --------------------------
-
-def is_support_query(text):
-
-    support_keywords = [
-        "return",
-        "refund",
-        "order",
-        "cancel",
-        "exchange"
-    ]
-
-    text = text.lower()
-
-    return any(k in text for k in support_keywords)
-
-
-# --------------------------
-# SHOPPING DETECTION
-# --------------------------
-
-def is_shopping_query(text):
-
-    shopping_keywords = [
-        "dress",
-        "recommend",
-        "show",
-        "suggest",
-        "price",
-        "size",
-        "under",
-        "category"
-    ]
-
-    text = text.lower()
-
-    return any(k in text for k in shopping_keywords)
-
-
-# --------------------------
-# HEADSTART MESSAGE
-# --------------------------
-
 def generate_headstart_message():
 
     if not CATEGORIES:

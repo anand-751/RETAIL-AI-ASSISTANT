@@ -40,7 +40,7 @@ def main():
         # ROUTE QUERY
         # -------------------------------------------------
 
-        route = route_query(user_input)
+        route = route_query(user_input).upper().strip()
 
         try:
 
@@ -88,6 +88,16 @@ def main():
                 })
 
                 print("\nAssistant:\n", result["output"], "\n")
+                
+                
+            elif route == "GENERAL":
+
+                print(
+                    "\nAssistant:\n"
+                    "Hi! 👋 I can help with:\n"
+                    "• Product recommendations\n"
+                    "• Order returns or refunds\n"
+                )
 
             # -------------------------------------------------
             # FALLBACK (should rarely happen)
