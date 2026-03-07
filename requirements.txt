@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+pandas
+faiss-cpu
+python-dotenv
+google-generativeai
